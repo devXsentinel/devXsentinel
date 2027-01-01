@@ -536,7 +536,8 @@ async function main() {
     }
   }
   if (commits.length === 0) {
-    for (const r of repos.slice(0, 5)) {
+    const pushedRepos = [...repos].sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
+    for (const r of pushedRepos.slice(0, 5)) {
       try {
         const rc = await fetchJson(`https://api.github.com/repos/${r.full_name}/commits?per_page=3`, ghHeaders());
         if (Array.isArray(rc)) {

@@ -5,8 +5,8 @@ name: Auto-Update Profile README
 
 on:
   schedule:
-    # Refreshes every 6 hours (repos, stars, commits, streaks, and weather)
-    - cron: "0 */6 * * *"
+    # Refreshes every 10 minutes (repos, stars, commits, streaks, and weather)
+    - cron: "*/10 * * * *"
   workflow_dispatch:
   push:
     branches:
