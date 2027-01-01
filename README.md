@@ -3,8 +3,6 @@
   <img src="./assets/pixel-room-dark.svg" width="100%" alt="Ravish Kumar Pixel Studio" />
 </picture>
 
-<sub>The window shows the weather in Nashik, Maharashtra right now (22°C). The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
-
 <p>
   <a href="https://github.com/devXsentinel">GitHub</a> ·
   <a href="https://ravish-kumar.vercel.app/">Website</a>
@@ -23,12 +21,12 @@
 ### `> PROJECTS`
 
 <p>
-  <a href="https://github.com/devXsentinel/Scroll-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-0-light.svg" /><img src="./assets/project-0-dark.svg" width="49%" alt="Scroll-portfolio: A scroll-driven comic-book portfolio built with Next.js, React Three Fiber, GSAP &amp; Tone.js. Features 12 interactive 3D issues, custom GLSL shaders, and an accessible Print Edition." /></picture></a>
-  <a href="https://github.com/devXsentinel/3d-virtual-museum"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img src="./assets/project-1-dark.svg" width="49%" alt="3d-virtual-museum: A self-hosted 3D virtual museum experience featuring customizable 3D visitor avatars, 1st/3rd person cameras, framed artwork inspection, and video projection." /></picture></a>
+  <a href="https://github.com/devXsentinel/cake-studio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-0-light.svg" /><img src="./assets/project-0-dark.svg" width="49%" alt="cake-studio: Cake Studio — Interactive 3D artisan patisserie showcase and bespoke custom cake designer" /></picture></a>
+  <a href="https://github.com/devXsentinel/my-snap"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img src="./assets/project-1-dark.svg" width="49%" alt="my-snap: MY SNAP — Local-first AI event photography discovery platform" /></picture></a>
 </p>
 <p>
-  <a href="https://github.com/devXsentinel/local-tube"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg" /><img src="./assets/project-2-dark.svg" width="49%" alt="local-tube: Zero-install, single-binary offline synchronized watch-party and local media server with Liquid Glass UI" /></picture></a>
-  <a href="https://github.com/devXsentinel/my-snap"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg" /><img src="./assets/project-3-dark.svg" width="49%" alt="my-snap: MY SNAP — Local-first AI event photography discovery platform" /></picture></a>
+  <a href="https://github.com/devXsentinel/ruledsheet-studio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg" /><img src="./assets/project-2-dark.svg" width="49%" alt="ruledsheet-studio: Turn Word (.docx) assignments into realistic handwriting aligned on physical ruled notebook paper. Free, client-side, print-ready vector PDF generator." /></picture></a>
+  <a href="https://github.com/devXsentinel/fashion"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg" /><img src="./assets/project-3-dark.svg" width="49%" alt="fashion: fashion — Minimalist Outerwear &amp; Everyday Essentials Storefront" /></picture></a>
 </p>
 
 <picture>

@@ -548,9 +548,22 @@ async function main() {
     }
   }
 
-  const topRepos = [...repos]
-    .filter((r) => !r.fork)
-    .sort((a, b) => (b.stargazers_count - a.stargazers_count) || (new Date(b.pushed_at) - new Date(a.pushed_at)))
+  const FAVORITE_REPOS = ['cake-studio', 'my-snap', 'ruledsheet-studio', 'fashion'];
+  const repoByName = new Map(repos.map((r) => [String(r.name || '').toLowerCase(), r]));
+  const picked = [];
+  const used = new Set();
+  for (const fav of FAVORITE_REPOS) {
+    const match = repoByName.get(fav.toLowerCase());
+    if (match) {
+      picked.push(match);
+      used.add(match.name.toLowerCase());
+    }
+  }
+  const rest = [...repos]
+    .filter((r) => !r.fork && !used.has(String(r.name || '').toLowerCase()))
+    .sort((a, b) => (b.stargazers_count - a.stargazers_count) || (new Date(b.pushed_at) - new Date(a.pushed_at)));
+
+  const topRepos = [...picked, ...rest]
     .slice(0, 4)
     .map((r) => ({
       name: r.name,
@@ -618,8 +631,6 @@ async function main() {
   <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-room-light.svg" />
   <img src="./assets/pixel-room-dark.svg" width="100%" alt="${esc(data.user.name)} Pixel Studio" />
 </picture>
-
-<sub>The window shows the weather in ${esc(formatLocation(data.user.location))} right now (${data.weather.tempC}°C). The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
 <p>
   <a href="${data.user.html_url}">GitHub</a>${websiteLink}
