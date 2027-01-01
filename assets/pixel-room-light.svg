@@ -14,15 +14,13 @@
     <rect x="0" y="404" width="880" height="3" fill="#362113" />
 
     <rect x="74" y="64" width="166" height="156" fill="#3b2618" />
-    <rect x="82" y="72" width="150" height="140" fill="#101b38" />
-    <circle cx="196" cy="98" r="10" fill="#fde68a" /><circle cx="200" cy="95" r="8" fill="#101b38" />
-           <rect x="104" y="94" width="4" height="4" fill="#fef08a" /><rect x="134" y="122" width="4" height="4" fill="#ffffff" />
-           <rect x="184" y="150" width="4" height="4" fill="#fef08a" /><rect x="116" y="176" width="4" height="4" fill="#ffffff" />
+    <rect x="82" y="72" width="150" height="140" fill="#7cc0ff" />
+    <rect x="102" y="96" width="38" height="12" fill="#ffffff" /><rect x="172" y="128" width="42" height="14" fill="#ffffff" />
     <rect x="153" y="72" width="8" height="140" fill="#3b2618" />
     <rect x="82" y="138" width="150" height="8" fill="#3b2618" />
     <rect x="66" y="218" width="182" height="12" fill="#593a24" />
     <rect x="86" y="196" width="48" height="16" rx="3" fill="#0d1117" opacity="0.72" />
-    <text x="110" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6edf3">20°C</text>
+    <text x="110" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6edf3">22°C</text>
 
     <rect x="330" y="28" width="240" height="48" fill="#0f131c" />
     <rect x="336" y="34" width="228" height="36" fill="#ebe5d5" />
@@ -34,7 +32,7 @@
     <line x1="712" y1="70" x2="723" y2="74" stroke="#181c28" stroke-width="2.5" />
 
     <rect x="612" y="152" width="160" height="12" fill="#5c3c24" />
-    <rect x="630" y="108" width="13" height="44" fill="#3178c6" stroke="#0d1117" stroke-width="1" /><rect x="646" y="114" width="13" height="38" fill="#e34c26" stroke="#0d1117" stroke-width="1" /><rect x="662" y="108" width="13" height="44" fill="#3572a5" stroke="#0d1117" stroke-width="1" /><rect x="678" y="114" width="13" height="38" fill="#38bdf8" stroke="#0d1117" stroke-width="1" /><rect x="694" y="108" width="13" height="44" fill="#f1e05a" stroke="#0d1117" stroke-width="1" />
+    <rect x="630" y="108" width="13" height="44" fill="#3178c6" stroke="#0d1117" stroke-width="1" /><rect x="646" y="114" width="13" height="38" fill="#e34c26" stroke="#0d1117" stroke-width="1" /><rect x="662" y="108" width="13" height="44" fill="#3572a5" stroke="#0d1117" stroke-width="1" /><rect x="678" y="114" width="13" height="38" fill="#f1e05a" stroke="#0d1117" stroke-width="1" /><rect x="694" y="108" width="13" height="44" fill="#38bdf8" stroke="#0d1117" stroke-width="1" /><rect x="710" y="114" width="13" height="38" fill="#f1e05a" stroke="#0d1117" stroke-width="1" />
 
     <rect x="612" y="246" width="160" height="12" fill="#5c3c24" />
     <rect x="646" y="226" width="14" height="18" fill="#f59e0b" />
@@ -48,7 +46,7 @@
     <rect x="344" y="108" width="212" height="122" fill="#0b1410" />
     <g clip-path="url(#screenClip)">
       <g>
-        <text x="352" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Optimize images…</text><text x="352" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">Scroll-portfolio: Add Google Sear…</text><text x="352" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Add Google Sear…</text><text x="352" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Add live Vercel deployme…</text><text x="352" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">fashion: Configure Vercel deploym…</text><text x="352" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Initial commit: fashion …</text><text x="352" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">cake-studio: docs: add live Verce…</text><text x="352" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">cake-studio: feat: Cake Studio 3D…</text><text x="352" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">local-tube: Fix mobile responsive…</text><text x="352" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">local-tube: Keep embedded dist/.g…</text>
+        <text x="352" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">devXsentinel: feat: add Pixel Stu…</text><text x="352" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">devXsentinel: chore: initialize p…</text><text x="352" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Optimize images…</text><text x="352" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">Scroll-portfolio: Add Google Sear…</text><text x="352" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Add Google Sear…</text><text x="352" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Add live Vercel deployme…</text><text x="352" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">fashion: Configure Vercel deploym…</text><text x="352" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Initial commit: fashion …</text><text x="352" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">cake-studio: docs: add live Verce…</text><text x="352" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">cake-studio: feat: Cake Studio 3D…</text>
         <animateTransform attributeName="transform" type="translate" values="0,12; 0,-96; 0,12" dur="14s" repeatCount="indefinite" />
       </g>
       <rect x="344" y="210" width="212" height="20" fill="#0b1410" opacity="0.92" />

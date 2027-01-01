@@ -3,7 +3,7 @@
   <img src="./assets/pixel-room-dark.svg" width="100%" alt="Ravish Kumar Pixel Studio" />
 </picture>
 
-<sub>The window shows the weather in Nashik, Maharashtra right now (20°C). The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+<sub>The window shows the weather in Nashik, Maharashtra right now (22°C). The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
 <p>
   <a href="https://github.com/devXsentinel">GitHub</a> ·
