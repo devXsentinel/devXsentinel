@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" shape-rendering="crispEdges" role="img" aria-label="Ravish Kumar Pixel Studio">
+  <title>Ravish Kumar — Pixel Studio</title>
+  <defs>
+    <clipPath id="screenClip"><rect x="344" y="108" width="212" height="122" rx="2" /></clipPath>
+    <clipPath id="roomClip"><rect x="0" y="0" width="880" height="420" rx="16" /></clipPath>
+  </defs>
+  <g clip-path="url(#roomClip)">
+    <rect x="0" y="0" width="20" height="332" fill="#232838" /><rect x="20" y="0" width="20" height="332" fill="#282e40" /><rect x="40" y="0" width="20" height="332" fill="#232838" /><rect x="60" y="0" width="20" height="332" fill="#282e40" /><rect x="80" y="0" width="20" height="332" fill="#232838" /><rect x="100" y="0" width="20" height="332" fill="#282e40" /><rect x="120" y="0" width="20" height="332" fill="#232838" /><rect x="140" y="0" width="20" height="332" fill="#282e40" /><rect x="160" y="0" width="20" height="332" fill="#232838" /><rect x="180" y="0" width="20" height="332" fill="#282e40" /><rect x="200" y="0" width="20" height="332" fill="#232838" /><rect x="220" y="0" width="20" height="332" fill="#282e40" /><rect x="240" y="0" width="20" height="332" fill="#232838" /><rect x="260" y="0" width="20" height="332" fill="#282e40" /><rect x="280" y="0" width="20" height="332" fill="#232838" /><rect x="300" y="0" width="20" height="332" fill="#282e40" /><rect x="320" y="0" width="20" height="332" fill="#232838" /><rect x="340" y="0" width="20" height="332" fill="#282e40" /><rect x="360" y="0" width="20" height="332" fill="#232838" /><rect x="380" y="0" width="20" height="332" fill="#282e40" /><rect x="400" y="0" width="20" height="332" fill="#232838" /><rect x="420" y="0" width="20" height="332" fill="#282e40" /><rect x="440" y="0" width="20" height="332" fill="#232838" /><rect x="460" y="0" width="20" height="332" fill="#282e40" /><rect x="480" y="0" width="20" height="332" fill="#232838" /><rect x="500" y="0" width="20" height="332" fill="#282e40" /><rect x="520" y="0" width="20" height="332" fill="#232838" /><rect x="540" y="0" width="20" height="332" fill="#282e40" /><rect x="560" y="0" width="20" height="332" fill="#232838" /><rect x="580" y="0" width="20" height="332" fill="#282e40" /><rect x="600" y="0" width="20" height="332" fill="#232838" /><rect x="620" y="0" width="20" height="332" fill="#282e40" /><rect x="640" y="0" width="20" height="332" fill="#232838" /><rect x="660" y="0" width="20" height="332" fill="#282e40" /><rect x="680" y="0" width="20" height="332" fill="#232838" /><rect x="700" y="0" width="20" height="332" fill="#282e40" /><rect x="720" y="0" width="20" height="332" fill="#232838" /><rect x="740" y="0" width="20" height="332" fill="#282e40" /><rect x="760" y="0" width="20" height="332" fill="#232838" /><rect x="780" y="0" width="20" height="332" fill="#282e40" /><rect x="800" y="0" width="20" height="332" fill="#232838" /><rect x="820" y="0" width="20" height="332" fill="#282e40" /><rect x="840" y="0" width="20" height="332" fill="#232838" /><rect x="860" y="0" width="20" height="332" fill="#282e40" />
+    <rect x="0" y="330" width="880" height="10" fill="#2c221c" />
+    <rect x="0" y="340" width="880" height="80" fill="#462d1b" />
+    <rect x="0" y="358" width="880" height="3" fill="#362113" />
+    <rect x="0" y="382" width="880" height="3" fill="#362113" />
+    <rect x="0" y="404" width="880" height="3" fill="#362113" />
+
+    <rect x="74" y="64" width="166" height="156" fill="#3b2618" />
+    <rect x="82" y="72" width="150" height="140" fill="#101b38" />
+    <circle cx="196" cy="98" r="10" fill="#fde68a" /><circle cx="200" cy="95" r="8" fill="#101b38" />
+           <rect x="104" y="94" width="4" height="4" fill="#fef08a" /><rect x="134" y="122" width="4" height="4" fill="#ffffff" />
+           <rect x="184" y="150" width="4" height="4" fill="#fef08a" /><rect x="116" y="176" width="4" height="4" fill="#ffffff" />
+    <rect x="153" y="72" width="8" height="140" fill="#3b2618" />
+    <rect x="82" y="138" width="150" height="8" fill="#3b2618" />
+    <rect x="66" y="218" width="182" height="12" fill="#593a24" />
+    <rect x="86" y="196" width="48" height="16" rx="3" fill="#0d1117" opacity="0.72" />
+    <text x="110" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6edf3">20°C</text>
+
+    <rect x="330" y="28" width="240" height="48" fill="#0f131c" />
+    <rect x="336" y="34" width="228" height="36" fill="#ebe5d5" />
+    <text x="450" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="800" letter-spacing="2" fill="#181c28">RAVISH KUMAR</text>
+
+    <circle cx="712" cy="70" r="24" fill="#0f131c" />
+    <circle cx="712" cy="70" r="20" fill="#ebe5d5" />
+    <line x1="712" y1="70" x2="712" y2="56" stroke="#181c28" stroke-width="3" />
+    <line x1="712" y1="70" x2="723" y2="74" stroke="#181c28" stroke-width="2.5" />
+
+    <rect x="612" y="152" width="160" height="12" fill="#5c3c24" />
+    <rect x="630" y="108" width="13" height="44" fill="#3178c6" stroke="#0d1117" stroke-width="1" /><rect x="646" y="114" width="13" height="38" fill="#e34c26" stroke="#0d1117" stroke-width="1" /><rect x="662" y="108" width="13" height="44" fill="#3572a5" stroke="#0d1117" stroke-width="1" /><rect x="678" y="114" width="13" height="38" fill="#38bdf8" stroke="#0d1117" stroke-width="1" /><rect x="694" y="108" width="13" height="44" fill="#f1e05a" stroke="#0d1117" stroke-width="1" />
+
+    <rect x="612" y="246" width="160" height="12" fill="#5c3c24" />
+    <rect x="646" y="226" width="14" height="18" fill="#f59e0b" />
+    <rect x="649" y="242" width="8" height="4" fill="#b45309" />
+    <rect x="682" y="226" width="14" height="18" fill="#f59e0b" />
+    <rect x="685" y="242" width="8" height="4" fill="#b45309" />
+    <rect x="718" y="226" width="14" height="18" fill="#f59e0b" />
+    <rect x="721" y="242" width="8" height="4" fill="#b45309" />
+
+    <rect x="336" y="100" width="228" height="138" fill="#0a0e14" stroke="#2d3648" stroke-width="3" />
+    <rect x="344" y="108" width="212" height="122" fill="#0b1410" />
+    <g clip-path="url(#screenClip)">
+      <g>
+        <text x="352" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Optimize images…</text><text x="352" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">Scroll-portfolio: Add Google Sear…</text><text x="352" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">Scroll-portfolio: Add Google Sear…</text><text x="352" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Add live Vercel deployme…</text><text x="352" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">fashion: Configure Vercel deploym…</text><text x="352" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">fashion: Initial commit: fashion …</text><text x="352" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">cake-studio: docs: add live Verce…</text><text x="352" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">cake-studio: feat: Cake Studio 3D…</text><text x="352" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7ee787">local-tube: Fix mobile responsive…</text><text x="352" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#a5d6ff">local-tube: Keep embedded dist/.g…</text>
+        <animateTransform attributeName="transform" type="translate" values="0,12; 0,-96; 0,12" dur="14s" repeatCount="indefinite" />
+      </g>
+      <rect x="344" y="210" width="212" height="20" fill="#0b1410" opacity="0.92" />
+      <text x="352" y="224" font-family="ui-monospace, monospace" font-size="10.5" fill="#39d353">$ git log --oneline</text>
+    </g>
+    <rect x="440" y="238" width="20" height="24" fill="#1e2430" />
+    <rect x="416" y="258" width="68" height="6" fill="#2d3648" />
+
+    <rect x="278" y="176" width="44" height="18" fill="#2b3344" />
+    <polygon points="282,194 318,194 334,258 266,258" fill="#fbbf24" opacity="0.11" />
+    <rect x="294" y="194" width="6" height="68" fill="#374151" />
+    <rect x="282" y="258" width="32" height="6" fill="#1f2937" />
+
+    <rect x="242" y="264" width="380" height="14" fill="#6b4426" />
+    <rect x="256" y="278" width="14" height="72" fill="#4f311b" />
+    <rect x="592" y="278" width="14" height="72" fill="#4f311b" />
+
+    <rect x="540" y="240" width="20" height="24" fill="#ebe5d5" />
+    <rect x="560" y="246" width="6" height="12" fill="#ebe5d5" />
+    <path d="M546 234 L546 226 M554 234 L554 224" stroke="#cbd5e1" stroke-width="2" opacity="0.65">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3s" repeatCount="indefinite" />
+    </path>
+
+    <rect x="486" y="220" width="14" height="78" fill="#374151" />
+    <rect x="458" y="290" width="54" height="12" fill="#4b5563" />
+    <rect x="480" y="302" width="10" height="46" fill="#1f2937" />
+    <rect x="466" y="346" width="38" height="6" fill="#1f2937" />
+
+    <rect x="176" y="314" width="36" height="36" fill="#8b4513" />
+    <rect x="172" y="308" width="44" height="8" fill="#a0522d" />
+    <rect x="190" y="266" width="8" height="42" fill="#16a34a" />
+    <rect x="170" y="272" width="20" height="12" fill="#22c55e" />
+    <rect x="198" y="284" width="22" height="12" fill="#22c55e" />
+    <rect x="178" y="256" width="18" height="10" fill="#4ade80" />
+
+    <rect x="656" y="336" width="52" height="18" fill="#e08e36" />
+    <rect x="700" y="324" width="22" height="22" fill="#e08e36" />
+    <rect x="702" y="318" width="6" height="6" fill="#e08e36" />
+    <rect x="714" y="318" width="6" height="6" fill="#e08e36" />
+    <rect x="634" y="346" width="22" height="8" fill="#c77624" />
+    <text x="724" y="296" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#94a3b8">Z
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite" />
+    </text>
+    <text x="736" y="280" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#94a3b8">z
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite" />
+    </text>
+  </g>
+</svg>
